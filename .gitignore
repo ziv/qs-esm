@@ -1,0 +1,10 @@
+.idea
+node_modules
+dist
+original
+.claude
+**/*.js
+**/*.js.map
+**/*.d.ts
+**/*.d.ts.map
+**/*.cjs

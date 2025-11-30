@@ -1,0 +1,61 @@
+{
+  "name": "qs-esm",
+  "version": "0.0.0",
+  "type": "module",
+  "exports": "./lib.js",
+  "types": "./lib.d.ts",
+  "scripts": {
+    "dev": "vite",
+    "build-page": "vite build",
+    "build": "tsc && vite --config vite.lib.js build && cp package*json dist/. && cp readme.md dist/",
+    "preview": "vite preview",
+    "test": "node --import tsx --test 'test/**/*.test.ts'"
+  },
+  "sideEffects": false,
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.2",
+    "vite-plugin-dts": "^4.5.4"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "author": "Ziv Perry",
+  "license": "MIT",
+  "keywords": [
+    "qs",
+    "querystring",
+    "query-string",
+    "url-params",
+    "url-parameters",
+    "esm"
+  ],
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ziv/qs-esm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ziv/qs-esm/issues"
+  },
+  "homepage": "https://github.com/ziv/qs-esm#readme",
+  "release": {
+    "plugins": [
+      "@semantic-release/commit-analyzer",
+      "@semantic-release/release-notes-generator",
+      "@semantic-release/npm",
+      "@semantic-release/github"
+    ]
+  },
+  "files": [
+    "lib.js",
+    "lib.d.ts",
+    "readme.md"
+  ]
+}
